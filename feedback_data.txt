@@ -1,0 +1,2 @@
+Good Service,5,Positive
+Delivery was late,3,Neutral
